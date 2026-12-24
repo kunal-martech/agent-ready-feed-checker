@@ -4,6 +4,10 @@ Check whether your product feed is ready for AI shopping agents. Upload a feed (
 
 Web page: https://kunal-martech.github.io/agent-ready-feed-checker/
 
+![Agent-Ready Feed Checker showing sample results](docs/screenshot.png)
+
+*Sample data. Runs entirely in your browser.*
+
 ## What it is
 
 A free tool that reads your product feed file and compares it with OpenAI's published product feed schema. It tells you:
