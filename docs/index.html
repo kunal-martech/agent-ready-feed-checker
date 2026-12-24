@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent-Ready Feed Checker</title>
+<meta name="description" content="Check a product feed against OpenAI's published product feed schema. Runs entirely in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header>
+  <h1>Agent-Ready Feed Checker</h1>
+  <p>Check a product feed against OpenAI's published product feed schema (Stable). Accepts OpenAI-format feeds and Shopify or WooCommerce product exports.</p>
+  <p class="privacy"><strong>Privacy:</strong> your feed is processed in this browser tab. It is never uploaded, and this page makes no network requests with your data.</p>
+</header>
+
+<main>
+<section aria-labelledby="in-h" class="card">
+  <h2 id="in-h">1. Provide your feed</h2>
+  <div id="drop" class="drop">
+    <label for="feed-text">Paste feed content (CSV, TSV, JSON or JSONL)</label>
+    <textarea id="feed-text" rows="8" spellcheck="false" placeholder="item_id,title,description,url,..."></textarea>
+    <p class="row">
+      <label for="feed-file">Or choose a file (.csv .tsv .json .jsonl .txt)</label>
+      <input type="file" id="feed-file" accept=".csv,.tsv,.json,.jsonl,.txt">
+    </p>
+    <p class="hint">You can also drag a file onto this box.</p>
+    <p id="file-name" class="hint" aria-live="polite"></p>
+  </div>
+
+  <div class="grid">
+    <div>
+      <label for="format">File format</label>
+      <select id="format">
+        <option value="auto">Auto-detect</option>
+        <option value="csv">CSV</option>
+        <option value="tsv">TSV</option>
+        <option value="json">JSON</option>
+        <option value="jsonl">JSONL</option>
+      </select>
+    </div>
+    <div>
+      <label for="source">Feed source</label>
+      <select id="source">
+        <option value="auto">Auto-detect</option>
+        <option value="openai">OpenAI format</option>
+        <option value="shopify">Shopify product export</option>
+        <option value="woocommerce">WooCommerce product export</option>
+      </select>
+    </div>
+  </div>
+
+  <fieldset id="mapping-opts" hidden>
+    <legend>Shopify / WooCommerce settings (the exports do not contain these)</legend>
+    <div class="grid">
+      <div><label for="store-url">Store URL</label><input type="text" id="store-url" placeholder="https://www.example.com" autocomplete="off"></div>
+      <div><label for="currency">Currency (ISO code)</label><input type="text" id="currency" placeholder="USD" maxlength="3" autocomplete="off"></div>
+      <div><label for="seller-name">Seller name</label><input type="text" id="seller-name" placeholder="Example Store" autocomplete="off"></div>
+      <div><label for="countries">Target countries</label><input type="text" id="countries" value="US" autocomplete="off"></div>
+    </div>
+    <p class="hint">Target countries: comma-separated codes, default US. See the mapping notes after the check.</p>
+  </fieldset>
+
+  <p class="row">
+    <button type="button" id="check" class="primary">Check feed</button>
+    <button type="button" id="clear">Clear</button>
+  </p>
+  <div id="samples-box">
+    <p class="hint">Or try a bundled sample (made-up data, example.com only):</p>
+    <p id="samples" class="row"></p>
+    <p id="status" role="status" class="hint"></p>
+  </div>
+</section>
+
+<section id="results" aria-live="polite" aria-labelledby="res-h" tabindex="-1">
+  <h2 id="res-h" class="visually-hidden">Results</h2>
+  <div id="out"></div>
+</section>
+</main>
+
+<footer>
+  <p>Checks follow <a href="https://developers.openai.com/commerce/specs/file-upload/products" rel="noopener noreferrer">OpenAI's product feed schema (Stable)</a>, accessed <span id="accessed"></span>. The spec can change; always confirm against the official page.</p>
+  <p>Not affiliated with OpenAI or Google. Scores are this tool's own heuristic, not an OpenAI rating. Cannot verify that URLs are live or that images are valid.</p>
+  <p><a href="https://github.com/kunal-martech/agent-ready-feed-checker" rel="noopener noreferrer">Source code and documentation on GitHub</a> (MIT license)</p>
+</footer>
+
+<script src="lib/acp-feed-rules.js"></script>
+<script src="lib/feedcheck.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

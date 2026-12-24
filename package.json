@@ -1,0 +1,16 @@
+{
+  "name": "agent-ready-feed-checker",
+  "version": "1.0.0",
+  "description": "Checks whether a store's product feed is ready for AI shopping agents, against OpenAI's published product feed schema.",
+  "main": "docs/lib/feedcheck.js",
+  "bin": { "feedcheck": "bin/feedcheck.js" },
+  "scripts": { "test": "node --test" },
+  "files": ["bin", "docs/lib", "samples", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Kunal Yadav",
+  "repository": { "type": "git", "url": "git+https://github.com/kunal-martech/agent-ready-feed-checker.git" },
+  "homepage": "https://github.com/kunal-martech/agent-ready-feed-checker#readme",
+  "bugs": { "url": "https://github.com/kunal-martech/agent-ready-feed-checker/issues" },
+  "keywords": ["product-feed", "openai", "agentic-commerce", "shopify", "woocommerce", "validator"]
+}

@@ -1,0 +1,7 @@
+ID,Type,SKU,Name,Published,Short description,Description,In stock?,Stock,Backorders allowed?,Sale price,Regular price,Categories,Images,Parent,Weight (kg),Length (cm),Width (cm),Height (cm),Attribute 1 name,Attribute 1 value(s),Brands
+101,simple,WOO-BOARD,Bamboo cutting board,1,Bamboo board.,"<p>Solid bamboo cutting board with a juice groove, 40 x 28 cm, finished with food-safe oil.</p>",1,20,,19.00,25.00,"Kitchen > Boards, Gifts","https://example.com/wp/board.jpg, https://example.com/wp/board-2.jpg",,0.9,40,28,2,,,Northline
+200,variable,WOO-HOODIE,Cotton hoodie,1,,<p>Midweight cotton hoodie with a kangaroo pocket.</p>,1,,,,,Clothing > Hoodies,https://example.com/wp/hoodie.jpg,,,,,,Size,"S, M",Northline
+201,variation,WOO-HOODIE-S,Cotton hoodie - S,1,,,1,,,,45.00,,,id:200,,,,,Size,S,
+202,variation,WOO-HOODIE-M,Cotton hoodie - M,1,,,0,,notify,,45.00,,,id:200,,,,,Size,M,
+300,simple,,Gift card,1,,Digital gift card.,,,,,25.00,Gifts,,,,,,,,,
+400,external,EXT-1,Partner product,1,,,,,,,10.00,,,,,,,,,,

@@ -1,0 +1,6 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Price,Variant Compare At Price,Variant Barcode,Image Src,Image Position,Variant Image,Status
+canvas-tote,Canvas tote bag,<p>Heavy cotton canvas tote with an <strong>inner pocket</strong> and reinforced handles.</p>,Northline,Apparel & Accessories > Handbags,,Color,Natural,,,TOTE-NAT,350,shopify,12,deny,18.00,24.00,'629104150024,https://example.com/cdn/tote-natural.jpg,1,,active
+canvas-tote,,,,,,,Black,,,TOTE-BLK,350,shopify,0,continue,18.00,,,https://example.com/cdn/tote-black.jpg,2,https://example.com/cdn/tote-black.jpg,
+canvas-tote,,,,,,,,,,,,,,,,,,https://example.com/cdn/tote-detail.jpg,3,,
+soy-candle,Soy candle,"<p>Hand-poured soy wax candle, 40 hour burn time.</p>",Northline,,Candles,Title,Default Title,,,,280,,0,deny,14.50,,12345,https://example.com/cdn/candle.jpg,1,,active
+draft-item,Draft item,Not ready yet.,Northline,,,Title,Default Title,,,DRAFT-1,,shopify,5,deny,9.00,,,https://example.com/cdn/draft.jpg,,,draft
