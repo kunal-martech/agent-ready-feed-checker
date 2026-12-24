@@ -151,6 +151,8 @@ Everything runs on your machine. The web page checks your file inside your brows
 - Shopify and WooCommerce mapping covers the standard export columns only. Custom columns are listed as unmapped.
 - Product notes and risks: [docs/product-notes.md](docs/product-notes.md).
 
+Why the tool is built this way: see [docs/decisions.md](docs/decisions.md).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 Kunal Yadav.
